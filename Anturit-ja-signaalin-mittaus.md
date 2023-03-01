@@ -4,7 +4,7 @@
 
 Anturit kiinnitetään paalun yläpäähän, tyypillisesti 2* paalun halkaisijan verran paalun yläpäästä.  
 Suuremmilla putkipaaluilla voidaan jättää 1* halkaisijan päähän.  
-Anturit asetetaan symmetrisesti, yhtä kauas kulmista, kiihtyvysanturin pultti korkeudeltaan puoleen väliin venymäanturin pultteja.
+Anturit asetetaan symmetrisesti, yhtä kauas kulmista, kiihtyvysanturin pultti korkeudeltaan puoleen väliin venymäanturin pultteja.  
 ![Paalu anturoitu](https://user-images.githubusercontent.com/126638140/222040425-1c20c585-25dc-426f-86b7-d0438d1e0c98.png)
 
 Tyypilliset paalukoot:  
