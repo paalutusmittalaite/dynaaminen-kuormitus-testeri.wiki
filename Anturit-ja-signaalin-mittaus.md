@@ -1,7 +1,7 @@
-## Tarvittava anturointi:
+### Tarvittava anturointi:
 - Venymä anturi, perinteisesti käytetty M6 pultattavaa 3" välillä olevaa anturia, noin 500   me/mV/V (Mikrovenymää per millivoltti per voltti)  
 - Kiihtyvyys anturi, perinteisesti käytetty M6 pultattavaa 5000G anturia.  
-
+### Tyypillinen mittaus
 Anturit kiinnitetään paalun yläpäähän, tyypillisesti 2* paalun halkaisijan verran paalun yläpäästä.  
 Suuremmilla putkipaaluilla voidaan jättää 1* halkaisijan päähän.  
 Anturit asetetaan symmetrisesti, yhtä kauas kulmista, kiihtyvysanturin pultti korkeudeltaan puoleen väliin venymäanturin pultteja.  
